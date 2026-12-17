@@ -7,8 +7,9 @@ RSpec.describe Legion::Extensions::Acp::Actor::Discovery do
     expect(described_class.time).to eq(300)
   end
 
-  it 'returns the correct runner function' do
+  it 'declares discover_agents through the Core runner function accessor' do
     instance = described_class.allocate
-    expect(instance.runner_function).to eq(:discover_agents)
+    expect(instance.use_runner?).to be(true)
+    expect(instance.function).to eq(:discover_agents)
   end
 end

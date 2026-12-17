@@ -14,7 +14,7 @@ module Legion
             'Legion::Extensions::Acp::Runners::Acp'
           end
 
-          def runner_function
+          def function
             :discover_agents
           end
 
