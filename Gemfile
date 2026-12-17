@@ -4,8 +4,6 @@ source 'https://rubygems.org'
 
 gemspec
 
-gem 'legionio', '>= 1.9.52', require: false
-
 gem 'rspec', '~> 3.13'
 gem 'rubocop', '~> 1.75', require: false
 gem 'rubocop-legion', '~> 0.1', require: false
